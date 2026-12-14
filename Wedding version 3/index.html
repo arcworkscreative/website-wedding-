@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M &amp; A · Morris &amp; Angel — Wedding Invitation</title>
+  <meta name="description" content="By the grace of God and the blessings of our beloved parents, Morris L. Madayag and Angel D. Sermonia invite you to their wedding on Sunday, December 27, 2026 at 3:00 PM at Hacienda Candelaria, Plaridel, Santiago City." />
+
+  <!-- Open Graph / Messenger & Facebook Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="M &amp; A · Morris &amp; Angel Wedding" />
+  <meta property="og:title" content="M &amp; A · Morris &amp; Angel — Wedding Invitation" />
+  <meta property="og:description" content="Sunday, December 27, 2026 • 3:00 PM • Hacienda Candelaria, Plaridel, Santiago City. Tap to open your invitation and RSVP." />
+  <meta property="og:image" content="/assets/photos/og1.png?v=1" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Open Graph Meta Tags for Facebook & Messaging Apps -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://morrisfoundangelnuelove.vercel.app/" />
+<meta property="og:title" content="Morris & Angel — Wedding Invitation" />
+<meta property="og:description" content="Join us as we celebrate our special day. View event details and RSVP online." />
+<meta property="og:image" content="https://morrisfoundangelnuelove.vercel.app/preview.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+
+<!-- Optional: Only needed if you want to clear the fb:app_id warning in Sharing Debugger -->
+<meta property="fb:app_id" content="966242223397117" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="M &amp; A · Morris &amp; Angel — Wedding Invitation" />
+  <meta name="twitter:description" content="Sunday, December 27, 2026 • 3:00 PM • Hacienda Candelaria, Plaridel, Santiago City." />
+  <meta name="twitter:image" content="/assets/photos/og1.png?v=1" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="locked">
+
+  <!-- Ambient Dusty Blue & Sage Green Botanical Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="bg-botanical-wash"></div>
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+
+    <!-- Animated Corner Blue Floral & Sage Leaf Garlands -->
+    <div class="floral-corner floral-top-left" id="floral-top-left"></div>
+    <div class="floral-corner floral-top-right" id="floral-top-right"></div>
+    <div class="floral-corner floral-bottom-left" id="floral-bottom-left"></div>
+    <div class="floral-corner floral-bottom-right" id="floral-bottom-right"></div>
+
+    <!-- Floating Blue Petals & Sage Leaves Container -->
+    <div id="petal-container" class="petal-container"></div>
+  </div>
+
+  <!-- Dusty Blue & Sage Botanical Envelope Gate with Looping MP4 Video Background -->
+  <div id="envelope-gate" class="envelope-gate" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope for Morris and Angel">
+    <div class="gate-portrait-bg" aria-hidden="true">
+      <video
+        id="envelope-bg-video"
+        autoplay
+        muted
+        playsinline
+        loop
+        preload="auto"
+        data-candidates="assets/videos/envelope-bg.mp4,assets/videos/highlights.mp4,assets/videos/clip-1.mp4,assets/videos/wedding.mp4"
+      >
+        <source src="assets/videos/envelope-bg.mp4" type="video/mp4" />
+      </video>
+      <div class="gate-portrait-fade"></div>
+    </div>
+
+    <div class="gate-editorial-stage">
+      <header class="gate-header">
+        <p class="gate-script">By the Grace of God</p>
+        <p class="gate-recipient">YOU ARE CORDIALLY INVITED TO THE NUPTIALS OF</p>
+        <h2 class="gate-headline">MORRIS &amp; ANGEL</h2>
+
+        <div class="gate-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-diamonds">
+            <i></i><i></i><i></i><i></i>
+          </span>
+          <span class="divider-line"></span>
+        </div>
+
+        <p class="gate-event-kicker">HACIENDA CANDELARIA • PLARIDEL, SANTIAGO CITY</p>
+        <p class="gate-event-date">SUNDAY • DECEMBER 27, 2026 • 03:00 PM</p>
+      </header>
+
+      <!-- Dusty Blue & Sage Envelope -->
+      <div class="envelope-scene">
+        <div class="velvet-envelope" id="velvet-envelope">
+          <div class="envelope-letter-peek" aria-hidden="true">
+            <span>Madayag — Sermonia Nuptials</span>
+            <strong>Morris &amp; Angel</strong>
+          </div>
+
+          <div class="envelope-back"></div>
+          <div class="envelope-flap-top"></div>
+          <div class="envelope-pocket"></div>
+
+          <button
+            id="open-invitation-btn"
+            class="wax-seal-btn"
+            type="button"
+            aria-label="Tap the wax seal to open Morris and Angel's wedding invitation"
+          >
+            <span class="wax-seal-outer" aria-hidden="true">
+              <span class="wax-seal-inner">
+                <span class="wax-monogram">M&amp;A</span>
+              </span>
+            </span>
+            <span class="wax-tap-hint">Tap Seal to Open</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Audio Bar -->
+  <aside id="audio-bar" class="audio-bar hidden" aria-label="Background music controls">
+    <button id="music-toggle-btn" class="audio-btn" type="button">
+      <span id="music-status-text">Play Music</span>
+    </button>
+    <span class="track-pill">M &amp; A • Wedding Serenade</span>
+  </aside>
+
+  <main id="main-content" class="main-content">
+
+    <!-- 01. DUSTY BLUE ARCHED INVITATION HERO -->
+    <section id="couple" class="section hero-section">
+      <div class="container narrow-container">
+        <div class="arched-invitation-card text-reveal" style="--stagger: 0.08s;">
+          <div class="arched-inner-frame">
+            <div class="monogram-crest text-reveal" style="--stagger: 0.14s;" aria-hidden="true">
+              <div class="crest-ring">
+                <span class="crest-m">M</span>
+                <span class="crest-a">A</span>
+              </div>
+            </div>
+
+            <p class="grace-intro text-reveal" style="--stagger: 0.2s;">
+              By the grace of God<br />
+              and the blessings of our beloved parents,<br />
+              <em>We,</em>
+            </p>
+
+            <h1 class="couple-script-names text-reveal" style="--stagger: 0.28s;">
+              <span class="name-line">Morris</span>
+              <span class="ampersand-word">and</span>
+              <span class="name-line">Angel</span>
+            </h1>
+
+            <p class="full-surnames text-reveal" style="--stagger: 0.34s;">
+              MADAYAG — SERMONIA NUPTIALS
+            </p>
+
+            <p class="invite-verb text-reveal" style="--stagger: 0.38s;">
+              invite you to our wedding on
+            </p>
+
+            <div class="ornate-rule" aria-hidden="true">
+              <span></span><i>✦</i><span></span>
+            </div>
+
+            <div class="date-lockup text-reveal" style="--stagger: 0.44s;">
+              <div class="date-month">DECEMBER</div>
+              <div class="date-middle-row">
+                <span class="date-side">SUNDAY</span>
+                <span class="date-day-num">27</span>
+                <span class="date-side">03:00 PM</span>
+              </div>
+              <div class="date-year">2026</div>
+            </div>
+
+            <div class="hero-venue-summary text-reveal" style="--stagger: 0.5s;">
+              <p class="primary-church-name">
+                Hacienda Candelaria<br />
+                Plaridel, Santiago City
+              </p>
+              <p class="reception-follows">
+                <em>Ceremony &amp; Reception at</em><br />
+                <strong>Hacienda Candelaria</strong>
+              </p>
+              <p class="solemnized-note">
+                <em>Solemnized by</em><br />
+                <strong>Rev. Jose Adonis Manango &amp; Rev. Alexander Ritua</strong>
+              </p>
+            </div>
+
+            <div class="hero-actions text-reveal" style="--stagger: 0.56s;">
+              <a href="#venue" class="btn-primary">Venue &amp; Map</a>
+              <a href="#rsvp" class="btn-ghost">Confirm RSVP</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / MOTION MOMENTS (SINGLE MP4 VIDEO, AUTOPLAY, TAP TO ZOOM) -->
+    <section id="video-slideshow-section" class="section section-alt reveal">
+      <div class="container narrow-container">
+        <div class="section-header-center">
+          <span class="section-label text-reveal">02 / Motion Moments</span>
+          <h2 class="text-reveal">Morris &amp; Angel <em>On Film</em></h2>
+          <p class="section-desc center-desc text-reveal">
+            Watch our highlights reel as our story unfolds toward December 27, 2026.
+          </p>
+        </div>
+
+        <div class="video-slider-frame text-reveal">
+          <div class="single-video-box" id="single-video-box" title="Tap video to zoom">
+            <video
+              id="highlights-video"
+              class="reel-video"
+              autoplay
+              muted
+              playsinline
+              loop
+              preload="auto"
+              data-candidates="assets/videos/highlights.mp4,assets/videos/clip-1.mp4,assets/videos/wedding.mp4"
+            >
+              <source src="assets/videos/highlights.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / COUNTING THE DAYS -->
+    <section id="countdown" class="section reveal">
+      <div class="container narrow-container countdown-center">
+        <span class="section-label text-reveal">03 / Counting the Days</span>
+        <h2 class="text-reveal">Until We Say <em>“I Do”</em></h2>
+        <p class="section-desc center-desc text-reveal">
+          Sunday, December 27, 2026 at 3:00 PM • Hacienda Candelaria, Plaridel, Santiago City
+        </p>
+
+        <div class="countdown-grid text-reveal" id="countdown-timer" aria-live="polite">
+          <div class="time-box">
+            <span id="cd-days">00</span>
+            <small>Days</small>
+          </div>
+          <div class="time-box">
+            <span id="cd-hours">00</span>
+            <small>Hours</small>
+          </div>
+          <div class="time-box">
+            <span id="cd-minutes">00</span>
+            <small>Minutes</small>
+          </div>
+          <div class="time-box">
+            <span id="cd-seconds">00</span>
+            <small>Seconds</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / MADAYAG - SERMONIA NUPTIALS & WEDDING ENTOURAGE -->
+    <section id="entourage" class="section section-alt reveal">
+      <div class="container">
+        <div class="entourage-sheet">
+          <div class="entourage-header text-reveal">
+            <h2 class="entourage-couple-script">Madayag – Sermonia</h2>
+            <p class="nuptials-kicker">N U P T I A L S</p>
+            <p class="officiant-line">
+              Solemnized by <strong>Rev. Jose Adonis Manango &amp; Rev. Alexander Ritua</strong>
+            </p>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <!-- Parents -->
+          <p class="entourage-sub-caption text-reveal">With the blessings of our beloved parents</p>
+          <div class="entourage-pair-grid">
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role">Parents of the Groom</span>
+              <ul class="entourage-names">
+                <li>Ernesto Madayag</li>
+                <li>Emily Agustin</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role">Parents of the Bride</span>
+              <ul class="entourage-names">
+                <li>Reynaldo Sermonia</li>
+                <li>Naty Sermonia</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <!-- Principal Sponsors -->
+          <div class="entourage-group-heading text-reveal">
+            <span class="entourage-role">Principal Sponsors</span>
+            <p class="entourage-sub-caption">To guide and support us with wisdom and love</p>
+          </div>
+          <div class="entourage-pair-grid entourage-sponsors-pair">
+            <article class="entourage-block text-reveal">
+              <ul class="entourage-names">
+                <li>Rev. &amp; Ptra. Jose Adonis Manango</li>
+                <li>Rev. &amp; Ptra. Alexander Ritua</li>
+                <li>Mrs. Julia Bermudez, PhD</li>
+                <li>Mr. &amp; Mrs. Jojo Dizon</li>
+                <li>Atty. Roderic Cruz</li>
+                <li>Ptr. &amp; Ptra. Jeorge Datuin</li>
+                <li>Ptr. &amp; Ptra. James Valdez</li>
+                <li>Ptr. &amp; Ptra. Jerwin Millan</li>
+                <li>Ptr. &amp; Ptra. Eduard Mercado</li>
+                <li>Ptr. &amp; Ptra. Rony Buena-Agua</li>
+                <li>Ptra. Emily Valdez</li>
+                <li>Mrs. Jonalyn Duglayan</li>
+                <li>Mr. &amp; Mrs. Jovelyn Agustin</li>
+                <li>Mr. &amp; Mrs. Novito Lacuesta</li>
+                <li>Mr. &amp; Mrs. Josefina Valdez</li>
+                <li>Mr. &amp; Mrs. Jenny Chew</li>
+                <li>Mrs. Freda Wayyag</li>
+                <li>Mrs. Nenita Madayag</li>
+                <li>Mr. &amp; Mrs. Imelda Mateo</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <ul class="entourage-names">
+                <li>Mr. &amp; Mrs. Maximo Miguel</li>
+                <li>Mr. &amp; Mrs. David Tabadero</li>
+                <li>Mr. &amp; Mrs. Grego Tabadero</li>
+                <li>Mr. &amp; Mrs. Nievhes Quizon</li>
+                <li>Mr. &amp; Mrs. Vernadet Valdez</li>
+                <li>Mr. &amp; Mrs. Rolly Magno</li>
+                <li>Mr. &amp; Mrs. Danilo Bermudez</li>
+                <li>Mr. &amp; Mrs. Herminia Toquero</li>
+                <li>Mr. &amp; Mrs. Edna Rabacca</li>
+                <li>Mrs. Jocelyn Austria</li>
+                <li>Mrs. Nora Babaran</li>
+                <li>Mrs. Luz Dela Cruz</li>
+                <li>Mr. &amp; Mrs. Precy Bunagan</li>
+                <li>Mr. &amp; Mrs. Melvin Pascua</li>
+                <li>Mr. &amp; Mrs. Ricky Pasamonte</li>
+                <li>Mr. &amp; Mrs. Delfin Natividad</li>
+                <li>Mr. &amp; Mrs. Janjie Ulep</li>
+                <li>Mr. &amp; Mrs. Erwin Madalura</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <!-- Secondary Sponsors: Best Man & Maid of Honor -->
+          <div class="entourage-group-heading text-reveal">
+            <span class="entourage-role">Secondary Sponsors</span>
+            <p class="entourage-sub-caption">To assist us in our needs</p>
+          </div>
+          <div class="entourage-pair-grid">
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">Best Man</span>
+              <ul class="entourage-names">
+                <li>Levie Sermonia</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">Maid of Honor</span>
+              <ul class="entourage-names">
+                <li>Whranchazza Madayag</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <!-- Secondary Sponsors: Candle, Veil, Cord -->
+          <div class="entourage-triple-grid entourage-duties-grid">
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">To Light Our Path</span>
+              <ul class="entourage-names">
+                <li>Prince Nathan Mallari</li>
+                <li>Marvy Joy Valdez</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">To Clothe Us One</span>
+              <ul class="entourage-names">
+                <li>Azekiel Madayag</li>
+                <li>Precious Kyla Sermonia</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal entourage-span-two-mobile">
+              <span class="entourage-role-small">To Bind Us Together</span>
+              <ul class="entourage-names">
+                <li>Arvin Madayag</li>
+                <li>Zhairrinne Nicollette Mallari</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <!-- Little Groom & Little Bride -->
+          <div class="entourage-pair-grid">
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">Little Groom</span>
+              <ul class="entourage-names">
+                <li>Damien Pao</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">Little Bride</span>
+              <ul class="entourage-names">
+                <li>Princess Juris Sermonia</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <!-- Groomsmen & Bridesmaids -->
+          <p class="entourage-sub-caption text-reveal">Walking with us into our new chapter</p>
+          <div class="entourage-pair-grid">
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">Groomsmen</span>
+              <ul class="entourage-names">
+                <li>Clark Justin Lapada</li>
+                <li>Marvin Casita</li>
+                <li>Uan Jake Mallari</li>
+                <li>Aldrin Casita</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">Bridesmaids</span>
+              <ul class="entourage-names">
+                <li>Jhona Mae Velasquez</li>
+                <li>Edhelle Faith Mallari</li>
+                <li>Rashel Saflor</li>
+                <li>Roselyn Saflor</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <!-- Bearers (Love, God, Treasure) -->
+          <div class="entourage-triple-grid entourage-bearers-grid">
+            <article class="entourage-block entourage-span-two-mobile text-reveal">
+              <span class="entourage-role-small">To Carry Our<br />Symbol of Love</span>
+              <ul class="entourage-names">
+                <li>Jheo Adrian Duglayan</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">To Carry Our<br />Symbol of God</span>
+              <ul class="entourage-names">
+                <li>Jover Caleb Sermonia</li>
+              </ul>
+            </article>
+
+            <article class="entourage-block text-reveal">
+              <span class="entourage-role-small">To Carry Our<br />Symbol of Treasure</span>
+              <ul class="entourage-names">
+                <li>Sion Kenjie Sanchez</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="entourage-divider" aria-hidden="true"><span>✦</span></div>
+
+          <!-- Flower Girls -->
+          <div class="entourage-single-center text-reveal">
+            <span class="entourage-role-small">Flower Girls</span>
+            <ul class="entourage-names">
+              <li>Jielianne Madayag</li>
+              <li>Dhizyrie Policarpio</li>
+              <li>Ayesha Nicolle Agustin</li>
+              <li>Joairrah Keith Velasco</li>
+              <li>Camille Mae Pido</li>
+              <li>Mariane Gusto</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / PHOTO GALLERY COLLAGE (10 PHOTOS: 5 LEFT, 5 RIGHT, CLICK TO ZOOM) -->
+    <section id="gallery-collage" class="section reveal">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-label text-reveal">05 / Photo Gallery</span>
+          <h2 class="text-reveal">Our Engagement <em>Collage</em></h2>
+          <p class="section-desc center-desc text-reveal">
+            Click any photo to view it zoomed in on screen.
+          </p>
+        </div>
+
+        <div class="gallery-split-grid text-reveal" id="collage-grid">
+          <!-- Left Column: 5 Photos -->
+          <div class="gallery-col gallery-col-left">
+            <figure class="collage-item" data-caption="Morris &amp; Angel — Photo 1">
+              <img
+                data-candidates="assets/photos/gallery-1.jpg,assets/photos/gallery-1.jpeg,assets/photos/gallery-1.png,assets/photos/couple-1.jpg"
+                src="assets/photos/gallery-1.jpg"
+                alt="Morris and Angel Gallery Photo 1"
+              />
+            </figure>
+
+            <figure class="collage-item" data-caption="Morris &amp; Angel — Photo 2">
+              <img
+                data-candidates="assets/photos/gallery-2.jpg,assets/photos/gallery-2.jpeg,assets/photos/gallery-2.png,assets/photos/couple-2.jpg"
+                src="assets/photos/gallery-2.jpg"
+                alt="Morris and Angel Gallery Photo 2"
+              />
+            </figure>
+
+            <figure class="collage-item" data-caption="Morris &amp; Angel — Photo 3">
+              <img
+                data-candidates="assets/photos/gallery-3.jpg,assets/photos/gallery-3.jpeg,assets/photos/gallery-3.png,assets/photos/couple-3.jpg"
+                src="assets/photos/gallery-3.jpg"
+                alt="Morris and Angel Gallery Photo 3"
+              />
+            </figure>
+
+            <figure class="collage-item" data-caption="Morris &amp; Angel — Photo 4">
+              <img
+                data-candidates="assets/photos/gallery-4.jpg,assets/photos/gallery-4.jpeg,assets/photos/gallery-4.png,assets/photos/couple-4.jpg"
+                src="assets/photos/gallery-4.jpg"
+                alt="Morris and Angel Gallery Photo 4"
+              />
+            </figure>
+
+            <figure class="collage-item" data-caption="Morris &amp; Angel — Photo 5">
+              <img
+                data-candidates="assets/photos/gallery-5.jpg,assets/photos/gallery-5.jpeg,assets/photos/gallery-5.png,assets/photos/couple-1.jpg"
+                src="assets/photos/gallery-5.jpg"
+                alt="Morris and Angel Gallery Photo 5"
+              />
+            </figure>
+          </div>
+
+          <!-- Right Column: 5 Photos -->
+          <div class="gallery-col gallery-col-right">
+            <figure class="collage-item" data-caption="Morris &amp; Angel — Photo 6">
+              <img
+                data-candidates="assets/photos/gallery-6.jpg,assets/photos/gallery-6.jpeg,assets/photos/gallery-6.png,assets/photos/couple-2.jpg"
+                src="assets/photos/gallery-6.jpg"
+                alt="Morris and Angel Gallery Photo 6"
+              />
+            </figure>
+
+            <figure class="collage-item" data-caption="Morris &amp; Angel — Photo 7">
+              <img
+                data-candidates="assets/photos/gallery-7.jpg,assets/photos/gallery-7.jpeg,assets/photos/gallery-7.png,assets/photos/couple-3.jpg"
+                src="assets/photos/gallery-7.jpg"
+                alt="Morris and Angel Gallery Photo 7"
+              />
+            </figure>
+
+            <figure class="collage-item" data-caption="Morris &amp; Angel — Photo 8">
+              <img
+                data-candidates="assets/photos/gallery-8.jpg,assets/photos/gallery-8.jpeg,assets/photos/gallery-8.png,assets/photos/couple-4.jpg"
+                src="assets/photos/gallery-8.jpg"
+                alt="Morris and Angel Gallery Photo 8"
+              />
+            </figure>
+
+            <figure class="collage-item" data-caption="Morris &amp; Angel — Photo 9">
+              <img
+                data-candidates="assets/photos/gallery-9.jpg,assets/photos/gallery-9.jpeg,assets/photos/gallery-9.png,assets/photos/couple-1.jpg"
+                src="assets/photos/gallery-9.jpg"
+                alt="Morris and Angel Gallery Photo 9"
+              />
+            </figure>
+
+            <figure class="collage-item" data-caption="Morris &amp; Angel — Photo 10">
+              <img
+                data-candidates="assets/photos/gallery-10.jpg,assets/photos/gallery-10.jpeg,assets/photos/gallery-10.png,assets/photos/couple-2.jpg"
+                src="assets/photos/gallery-10.jpg"
+                alt="Morris and Angel Gallery Photo 10"
+              />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / CEREMONY & RECEPTION VENUE -->
+    <section id="venue" class="section section-alt reveal">
+      <div class="container narrow-container">
+        <div class="section-header-center">
+          <span class="section-label text-reveal">06 / Location &amp; Navigation</span>
+          <h2 class="text-reveal">Ceremony &amp; <em>Reception</em></h2>
+          <p class="section-desc center-desc text-reveal">
+            Join us for both our wedding ceremony and reception at <strong>Hacienda Candelaria</strong> in Plaridel, Santiago City.
+          </p>
+        </div>
+
+        <article class="venue-card text-reveal">
+          <div class="venue-slideshow-wrap">
+            <div class="slideshow venue-slideshow" id="venue-slideshow" aria-label="Hacienda Candelaria photo slideshow">
+              <div class="slides-track">
+                <div class="slide active">
+                  <img
+                    data-candidates="assets/photos/venue-1.png,assets/photos/venue-1.png,assets/photos/venue-1.png"
+                    src="assets/photos/venue-1.png"
+                    alt="Hacienda Candelaria View 1"
+                  />
+                </div>
+                <div class="slide">
+                  <img
+                    data-candidates="assets/photos/venue-2.png,assets/photos/venue-2.png,assets/photos/venue-2.png"
+                    src="assets/photos/venue-2.png"
+                    alt="Hacienda Candelaria View 2"
+                  />
+                </div>
+                <div class="slide">
+                  <img
+                    data-candidates="assets/photos/venue-3.png,assets/photos/venue-3.png,assets/photos/venue-3.png"
+                    src="assets/photos/venue-3.png"
+                    alt="Hacienda Candelaria View 3"
+                  />
+                </div>
+              </div>
+
+              <button type="button" class="slide-btn prev-btn" id="venue-prev" aria-label="Previous venue photo">‹</button>
+              <button type="button" class="slide-btn next-btn" id="venue-next" aria-label="Next venue photo">›</button>
+              <div class="slide-dots" id="venue-dots" aria-label="Venue slideshow navigation"></div>
+            </div>
+
+            <span class="venue-floating-tag">Ceremony &amp; Reception • 03:00 PM</span>
+            <span class="venue-photo-counter" id="venue-counter">1 / 3</span>
+          </div>
+
+          <div class="venue-card-body">
+            <h3>Hacienda Candelaria</h3>
+            <p class="venue-address">Plaridel, Santiago City, Isabela</p>
+            <p class="venue-note">
+              Please arrive by <strong>2:30 PM</strong> for seating prior to the solemn wedding ceremony at <strong>03:00 PM</strong> on Sunday, December 27, 2026.
+            </p>
+
+            <div class="venue-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Hacienda+Candelaria+Plaridel+Santiago+City"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary btn-full"
+              >
+                View Map on Google Maps ↗
+              </a>
+            </div>
+
+            <div class="qr-box">
+              <img
+                src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&color=223548&data=https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DHacienda%2BCandelaria%2BPlaridel%2BSantiago%2BCity"
+                alt="QR Code for Hacienda Candelaria"
+                width="108"
+                height="108"
+              />
+              <div>
+                <strong>Venue Location QR</strong>
+                <p>Scan with your phone camera for instant turn-by-turn directions to Hacienda Candelaria.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 07 / ATTIRE & COLOR PALETTE -->
+    <section id="attire" class="section reveal">
+      <div class="container narrow-container">
+        <div class="luxury-panel text-reveal">
+          <span class="section-label">07 / Dress Code</span>
+          <h2 class="script-section-title">Attire</h2>
+          <p class="panel-intro">
+            <strong>Smart Casual or Semi-Formal</strong> in shades of <strong>Blue</strong> and <strong>Green</strong>.
+          </p>
+
+          <figure class="attire-guide-photo-frame text-reveal">
+            <img
+              data-candidates="assets/photos/attire-guide.png,assets/photos/attire-guide.png,assets/photos/attire-guide.png"
+              src="assets/photos/attire-guide.png"
+              alt="Wedding Attire Guide for Morris and Angel"
+            />
+          </figure>
+
+          <div class="guest-attire-block">
+            <p class="guest-attire-text">
+              We kindly request our guests to dress in our wedding palette of <em>Dusty Blue</em> and <em>Sage Green</em> tones:
+            </p>
+
+            <div class="palette-grid" aria-label="Blue and Green wedding color palette">
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-navy" aria-hidden="true"></span>
+                <strong>Deep Blue</strong>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-sky" aria-hidden="true"></span>
+                <strong>Soft Blue</strong>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-dusty-blue" aria-hidden="true"></span>
+                <strong>Dusty Blue</strong>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-mint" aria-hidden="true"></span>
+                <strong>Mint</strong>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-sage" aria-hidden="true"></span>
+                <strong>Sage Green</strong>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-circle swatch-forest" aria-hidden="true"></span>
+                <strong>Leaf Green</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="luxury-callout">
+            <strong>Gentle Reminder:</strong> Kindly reserve white and ivory exclusively for the bride.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / NOTES TO GIFT & 09 / SCRATCH-TO-REVEAL HASHTAG SECTION -->
+    <section id="snap-and-share" class="section section-alt reveal">
+      <div class="container">
+        <div class="venue-cards-grid">
+          <article class="luxury-panel panel-compact text-reveal">
+            <div>
+              <span class="section-label">08 / Notes to Gift</span>
+              <h2 class="script-section-title">Wedding Gifts</h2>
+              <p class="panel-body-text">
+                “With all that we have, we've been truly blessed.<br />
+                You're presence and prayers are all that we request.<br />
+                But if you desire to give nonetheless<br />
+                a monetary gift is one we humbly suggest.”
+              </p>
+            </div>
+
+            <div class="gift-icon-box" aria-hidden="true">
+              <div class="gift-icon-circle">
+                <svg viewBox="0 0 64 64" width="54" height="54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="10" y="28" width="44" height="26" rx="4" stroke="#44637c" stroke-width="2.5" fill="#e2ecf3"/>
+                  <rect x="7" y="20" width="50" height="8" rx="3" stroke="#44637c" stroke-width="2.5" fill="#d4e2d8"/>
+                  <line x1="32" y1="20" x2="32" y2="54" stroke="#62806b" stroke-width="2.5"/>
+                  <path d="M32 20C32 20 20 20 20 13.5C20 10.5 22.5 8.5 25.5 8.5C29.5 8.5 32 14.5 32 20Z" stroke="#44637c" stroke-width="2.5" stroke-linejoin="round" fill="#d4e2d8"/>
+                  <path d="M32 20C32 20 44 20 44 13.5C44 10.5 41.5 8.5 38.5 8.5C34.5 8.5 32 14.5 32 20Z" stroke="#44637c" stroke-width="2.5" stroke-linejoin="round" fill="#d4e2d8"/>
+                </svg>
+              </div>
+              <span>With Love &amp; Gratitude</span>
+            </div>
+          </article>
+
+          <!-- 09 / SCRATCH CARD SECTION -->
+          <article class="luxury-panel panel-compact text-reveal">
+            <div>
+              <span class="section-label">09 / Our Hashtag</span>
+              <div class="scratch-wrapper" id="scratch-wrapper">
+                <div class="scratch-underlay" id="scratch-underlay">
+                  <div class="scratch-photo-frame">
+                    <img
+                      data-candidates="assets/photos/scratch-photo.jpg,assets/photos/scratch-photo.jpeg,assets/photos/scratch-photo.jpg,assets/photos/couple-1.jpg"
+                      src="assets/photos/scratch-photo.jpg"
+                      alt="Morris and Angel Scratch Reveal Photo"
+                    />
+                  </div>
+                  <div class="scratch-details-below">
+                    <h3 class="scratch-title">Spread the Love</h3>
+                    <p class="scratch-desc">
+                      Spread the love by using our official wedding hashtag on your posts and stories:
+                    </p>
+                    <div class="hashtag-pill">#MORRISfoundANGELnuineLove</div>
+                    
+                    <p class="scratch-closing">
+                      Tag us so we can relive every moment with you!
+                    </p>
+                  </div>
+                </div>
+
+                <canvas id="scratch-canvas" class="scratch-canvas" aria-label="Scratch here to reveal photo and wedding hashtag"></canvas>
+                <div class="scratch-prompt-overlay" id="scratch-prompt-overlay">
+                  <span>✦ Scratch it ✦</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 / RSVP (NAME & COMPANION ONLY) -->
+    <section id="rsvp" class="section reveal">
+      <div class="container narrow-container">
+        <div class="rsvp-card-box text-reveal">
+          <span class="section-label rsvp-eyebrow">10 / Kindly Respond</span>
+          <h2 class="rsvp-heading">RSVP &amp; <em>Attendance</em></h2>
+          <p class="rsvp-companion-note">
+            Please enter your name and companion details below. Should you wish to bring additional companions, kindly reach out to <strong>Morris</strong> at <a href="tel:09764661655">09764661655</a> or <strong>Angel</strong> at <a href="tel:09055817810">09055817810</a>.
+          </p>
+
+          <form id="rsvp-form" class="rsvp-form" autocomplete="off">
+            <div class="field">
+              <label for="guestName">Full Name *</label>
+              <input
+                id="guestName"
+                name="guestName"
+                type="text"
+                required
+                placeholder="Enter your full name"
+              />
+            </div>
+
+            <div class="field">
+              <label for="companionName">Companion Name(s) <span class="optional-tag">(Optional)</span></label>
+              <input
+                id="companionName"
+                name="companionName"
+                type="text"
+                placeholder="Enter your companion's name(s), if any"
+              />
+            </div>
+
+            <div class="field">
+              <label>Attendance *</label>
+              <div class="attendance-radio-group" role="radiogroup" aria-label="Attendance choice">
+                <label class="attendance-option">
+                  <input type="radio" name="attendance" value="Joyfully Accepts" checked />
+                  <span>✓ Joyfully Accepts</span>
+                </label>
+                <label class="attendance-option">
+                  <input type="radio" name="attendance" value="Regretfully Declines" />
+                  <span>✕ Regretfully Declines</span>
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" id="rsvp-submit-btn" class="confirm-rsvp-btn">
+              SUBMIT RSVP
+            </button>
+
+            <p id="rsvp-status" class="rsvp-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Zoom Lightbox Modal for Gallery Photos & MP4 Video -->
+  <div id="photo-lightbox" class="photo-lightbox hidden" role="dialog" aria-modal="true" aria-label="Zoomed media viewer">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close zoomed media">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">‹</button>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="" />
+      <video id="lightbox-video" class="hidden" controls autoplay loop playsinline></video>
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">›</button>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>M &amp; A · Morris L. Madayag &amp; Angel D. Sermonia • December 27, 2026 • Santiago City</p>
+      <a href="#couple">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Background Audio -->
+  <audio id="bg-audio" loop preload="auto">
+    <source src="assets/audio/wedding-music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
